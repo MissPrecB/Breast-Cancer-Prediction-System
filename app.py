@@ -55,6 +55,7 @@ RADAR_FEATURES = [
 ]
 
 
+@st.cache_resource
 def load_model():
     model = joblib.load(MODEL_PATH)
     scaler = joblib.load(SCALER_PATH)
