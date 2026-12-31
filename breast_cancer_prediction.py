@@ -1,4 +1,5 @@
 import joblib
+import json
 import numpy as np
 import pandas as pd
 from sklearn.datasets import load_breast_cancer
@@ -94,6 +95,17 @@ def main():
     print(f"Selected model: {best['model']}")
     print(f"Accuracy: {best['accuracy']:.4f}")
     print(f"F1 Score: {best['f1_score']:.4f}")
+
+  metrics = {
+    'model': best['model'],
+    'accuracy': float(best['accuracy']),
+    'precision': float(best['precision']),
+    'recall': float(best['recall']),
+    'f1_score': float(best['f1_score']),
+}
+
+with open('model_metrics.json', 'w') as file:
+    json.dump(metrics, file, indent=4)
 
     joblib.dump(best['trained_model'], 'breast_cancer_model.pkl')
     joblib.dump(scaler, 'scaler.pkl')
