@@ -33,26 +33,22 @@ def main():
     print(df.duplicated().sum())
 
     # Preprocessing
+    X = df.drop('target', axis=1)
+    y = df['target']
 
-X = df.drop('target', axis=1)
+    # Split data before scaling
+    X_train, X_test, y_train, y_test = train_test_split(
+        X,
+        y,
+        test_size=0.2,
+        random_state=42,
+        stratify=y,
+    )
 
-y = df['target']
-
-# Split data before scaling
-X_train, X_test, y_train, y_test = train_test_split(
-    X,
-    y,
-    test_size=0.2,
-    random_state=42,
-    stratify=y,
-)
-
-# Scale using training data only
-scaler = StandardScaler()
-
-X_train = scaler.fit_transform(X_train)
-
-X_test = scaler.transform(X_test)
+    # Scale using training data only
+    scaler = StandardScaler()
+    X_train = scaler.fit_transform(X_train)
+    X_test = scaler.transform(X_test)
 
     models = {
         'Logistic Regression': LogisticRegression(max_iter=10000, random_state=42),
