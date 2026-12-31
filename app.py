@@ -333,6 +333,7 @@ def histogram_chart(values):
     return fig
 
 
+@st.cache_data
 def load_dataset_info():
     cancer = load_breast_cancer()
     return cancer
