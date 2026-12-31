@@ -1,94 +1,171 @@
-
 # Breast Cancer Prediction System
 
-### An Interactive Machine Learning Approach to Breast Tumour Classification
+### From Diagnostic Measurements to Predictive Insight
 
-A machine learning project that uses clinical tumour measurements to classify breast tumours as **benign or malignant**. The project combines predictive modelling with an interactive Streamlit application to make model predictions accessible through a simple user interface.
+How can patterns in diagnostic measurements be translated into
+meaningful predictions?
 
-[**Launch Live Application**](https://group3bcpresictionsystem.streamlit.app/) | [**View Source Code**](https://github.com/MissPrecB/Precious-Bobie-Ansah)
+This project explores that question through statistical analysis and
+supervised machine learning, using the Wisconsin Diagnostic Breast
+Cancer (WDBC) dataset to classify breast tumours as **benign or
+malignant**.
 
----
+The work brings together data preparation, predictive modelling, model
+evaluation and interactive application development, making the resulting
+classification system accessible through a Streamlit interface.
 
-## Project Overview
+**[Explore the Live
+Application](https://missprecb-breast-cancer-prediction.streamlit.app/)**
+· **[View the Source
+Code](https://github.com/MissPrecB/Breast-Cancer-Prediction-System)**
 
-Breast cancer classification involves distinguishing between benign and malignant tumours using relevant diagnostic measurements. This project explores how supervised machine learning can support this classification process.
+------------------------------------------------------------------------
 
-Using the Wisconsin Diagnostic Breast Cancer dataset, the project applies machine learning techniques to develop a predictive model and presents its functionality through an interactive web application.
+## The Project
 
-## Project Objectives
+Data becomes useful when it helps us understand a problem, recognise
+patterns and evaluate possible outcomes.
 
-- Explore diagnostic features associated with breast tumour classification.
-- Develop and evaluate supervised machine learning models.
-- Identify a suitable predictive model based on evaluation results.
-- Build an interactive application for demonstrating model predictions.
+In this project, diagnostic measurements provide the basis for exploring
+how supervised machine learning can distinguish between two breast
+tumour classifications.
 
-## Dataset
+Rather than stopping at model development, the project extends the
+analytical process into an interactive application where users can
+explore the system's predictive functionality.
 
-**Wisconsin Diagnostic Breast Cancer (WDBC) Dataset**
+The result is a practical demonstration of how statistical thinking and
+technology can work together to address a real-world classification
+problem.
 
-The dataset contains numerical features computed from digitised images of fine needle aspirates (FNA) of breast masses.
+## What the Project Explores
+
+-   How diagnostic measurements relate to benign and malignant tumour
+    classifications.
+-   How preprocessing and feature scaling contribute to machine learning
+    workflows.
+-   How supervised classification algorithms can be developed and
+    evaluated.
+-   How model performance can inform predictive model selection.
+-   How a trained model can be integrated into an interactive
+    application.
+
+## Understanding the Data
+
+**Dataset:** Wisconsin Diagnostic Breast Cancer (WDBC)
+
+The dataset contains numerical measurements derived from digitised
+images of fine needle aspirates (FNA) of breast masses.
 
 These measurements describe characteristics of cell nuclei, including:
 
-- Radius
-- Texture
-- Perimeter
-- Area
-- Smoothness
-- Compactness
-- Concavity
-- Symmetry
-- Fractal dimension
+-   Radius
+-   Texture
+-   Perimeter
+-   Area
+-   Smoothness
+-   Compactness
+-   Concavity
+-   Symmetry
+-   Fractal dimension
 
-The target variable represents two classifications: benign and malignant.
+The classification target consists of two categories:
 
-## Methodology
+  Class           Meaning
+  --------------- ---------------
+  Benign (B)      Non-malignant
+  Malignant (M)   Malignant
+
+The dataset provides the foundation for developing and evaluating the
+classification models.
+
+## From Data to Prediction
 
 The project follows a structured machine learning workflow:
 
-1. **Data Preparation:** Loading and preparing the dataset for analysis.
-2. **Preprocessing:** Applying feature scaling to support model development.
-3. **Model Development:** Training and comparing supervised classification algorithms.
-4. **Model Evaluation:** Assessing predictive performance using appropriate evaluation metrics.
-5. **Model Selection:** Saving the selected model and fitted scaler for application use.
-6. **Deployment:** Integrating the trained model into an interactive Streamlit application.
+**01 --- Data Preparation**
 
-## Machine Learning Models
+Loading and preparing the diagnostic dataset for analysis.
 
-The project explores supervised classification techniques, including:
+**02 --- Preprocessing**
 
-- Support Vector Machine (SVM)
-- Other classification algorithms implemented in the training script.
+Applying appropriate preprocessing techniques, including feature
+scaling.
 
-The Support Vector Machine model achieved approximately **98% accuracy** in the reported evaluation.
+**03 --- Model Development**
 
-## Application Features
+Training supervised classification algorithms using the prepared data.
 
-The Streamlit application provides:
+**04 --- Model Evaluation**
 
-- An interactive interface for entering tumour measurements.
-- Automated preprocessing of input features.
-- Prediction of benign or malignant classifications.
-- Visual summaries and exploratory charts.
-- A dedicated histogram chart tab for exploring feature distributions.
+Assessing predictive performance using classification evaluation
+techniques.
 
-## Technologies Used
+**05 --- Model Selection**
 
-| Technology | Application |
-|---|---|
-| Python | Model development and application logic |
-| Pandas | Data manipulation |
-| NumPy | Numerical computations |
-| Scikit-learn | Machine learning and preprocessing |
-| Streamlit | Interactive web application |
-| Matplotlib / Seaborn | Data visualisation |
+Identifying a suitable model based on the reported evaluation results.
 
-*Confirm that every listed library is present in your project dependencies.*
+**06 --- Application Development**
 
-## Project Structure
+Integrating the trained model and fitted scaler into a Streamlit
+application.
 
-```text
-Precious-Bobie-Ansah/
+## The Predictive Model
+
+The project explores supervised classification, with **Support Vector
+Machine (SVM)** as the selected model.
+
+SVM is a classification algorithm that identifies decision boundaries
+between observations belonging to different classes.
+
+The selected model achieved approximately **98% accuracy in the reported
+evaluation**.
+
+However, accuracy alone does not fully describe classification
+performance. Measures such as sensitivity, specificity, precision,
+recall, F1-score and confusion matrix analysis provide additional
+perspectives, particularly when the consequences of classification
+errors differ.
+
+## Exploring the Application
+
+The Streamlit application translates the trained model into an
+interactive experience.
+
+Its functionality includes:
+
+-   **Input and prediction:** Enter diagnostic measurements and generate
+    a model prediction.
+-   **Automated preprocessing:** Apply the fitted scaler to input
+    features.
+-   **Classification output:** Display a benign or malignant prediction.
+-   **Data exploration:** View visual summaries of diagnostic
+    measurements.
+-   **Feature distributions:** Explore feature distributions through
+    histogram visualisations.
+
+**[Open the Breast Cancer Prediction
+System](https://missprecb-breast-cancer-prediction.streamlit.app/)**
+
+## Technology Stack
+
+  Tool           Role in the Project
+  -------------- ------------------------------------
+  Python         Programming and model development
+  Pandas         Data preparation and manipulation
+  NumPy          Numerical operations
+  Scikit-learn   Machine learning and preprocessing
+  Streamlit      Interactive application
+  Matplotlib     Data visualisation
+  Seaborn        Statistical visualisation
+
+*Dependencies should be verified against the repository's actual
+implementation.*
+
+## Repository Structure
+
+``` text
+Breast-Cancer-Prediction-System/
 │
 ├── app.py
 ├── breast_cancer_prediction.py
@@ -99,63 +176,104 @@ Precious-Bobie-Ansah/
 └── README.md
 ```
 
-## Running the Project Locally
+The repository brings together the application, model development
+script, saved model artefacts, dependencies and project documentation.
+The structure above should be reconciled with the actual deployment
+branch.
+
+## Run Locally
+
+### Requirements
+
+-   Python
+-   Git
 
 ### 1. Clone the repository
 
-```bash
-git clone https://github.com/MissPrecB/Precious-Bobie-Ansah.git
-cd Precious-Bobie-Ansah
+``` bash
+git clone https://github.com/MissPrecB/Breast-Cancer-Prediction-System.git
 ```
 
-### 2. Create a virtual environment
+### 2. Navigate to the project
 
-```bash
+``` bash
+cd Breast-Cancer-Prediction-System
+```
+
+### 3. Create a virtual environment
+
+``` bash
 python -m venv venv
 ```
 
-### 3. Activate the environment
+### 4. Activate the environment
 
-Windows:
+**Windows**
 
-```bash
+``` bash
 venv\Scripts\activate
 ```
 
-macOS / Linux:
+**macOS / Linux**
 
-```bash
+``` bash
 source venv/bin/activate
 ```
 
-### 4. Install dependencies
+### 5. Install dependencies
 
-```bash
+``` bash
 pip install -r requirements.txt
 ```
 
-### 5. Run the application
+### 6. Run the application
 
-```bash
+``` bash
 streamlit run app.py
 ```
 
-The application will open in your browser.
+## Considerations and Limitations
 
-## Important Note
+This project is an educational machine learning application, not a
+clinically validated diagnostic system.
 
-This application is an educational machine learning project and is not intended to replace professional medical assessment, clinical diagnosis or treatment decisions.
+Predictions reflect patterns learned from the dataset used in model
+development. They should not be interpreted as medical conclusions or
+used to guide treatment decisions.
 
-## Author
+Further independent validation, assessment of model generalisation,
+clinical evaluation and investigation of potential bias would be
+necessary before considering any real-world clinical application.
+
+## Where the Work Could Go Next
+
+Potential areas for further development include:
+
+-   More comprehensive model comparison and hyperparameter optimisation.
+-   Evaluation using additional classification metrics.
+-   Explainable machine learning to examine the factors influencing
+    predictions.
+-   Independent validation to investigate model generalisation.
+-   Improved application usability and automated testing.
+-   More robust model monitoring and deployment practices.
+
+## About the Author
 
 **Precious Bobie Ansah**
 
-Statistician | Data & Risk Analytics
+*Statistician \| Data & Risk Analytics*
 
-Interested in applying statistical methods, machine learning and data analytics to practical problems and better decision-making.
+Interested in the space where statistical thinking, technology and
+practical decision-making meet.
 
-[GitHub](https://github.com/MissPrecB) | [LinkedIn](https://www.linkedin.com/in/missprecb/)
+I am particularly interested in using data to investigate questions,
+understand patterns and develop analytical solutions to practical
+problems.
 
----
+[GitHub](https://github.com/MissPrecB) ·
+[LinkedIn](https://www.linkedin.com/in/missprecb/)
 
-*Developed as a machine learning capstone project.*
+------------------------------------------------------------------------
+
+*An exploration of how statistical methods and machine learning can
+translate data into predictive insight.*
