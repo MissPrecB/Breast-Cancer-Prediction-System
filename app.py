@@ -42,8 +42,12 @@ FEATURE_NAMES = [
 
 DEFAULT_VALUES = [14.0, 20.0, 90.0, 600.0, 0.1, 0.1, 0.1, 0.05, 0.18, 0.06,
                   0.5, 1.0, 6.0, 40.0, 0.005, 0.02, 0.03, 0.01, 0.02, 0.003,
-                  25.0, 25.0, 100.0, 900.0, 0.15, 0.3, 0.4, 0.1, 0.2, 0.07,
-                  0.3, 25.0]
+                  25.0, 25.0, 100.0, 900.0, 0.15, 0.3, 0.4, 0.1, 0.2, 0.07]
+
+assert len(FEATURE_NAMES) == len(DEFAULT_VALUES), (
+    "Feature names and default values must have equal lengths."
+)
+
 
 RADAR_FEATURES = [
     'mean radius',
