@@ -45,5 +45,6 @@ jobs:
           path: |
             breast_cancer_model.pkl
             scaler.pkl
+            model_metrics.json
           if-no-files-found: error
           retention-days: 30
